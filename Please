@@ -1,0 +1,25 @@
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/shlexware/Orion/main/source')))()
+
+-- ชื่อเมนูหลักใช้ภาษาไทยได้
+local Window = OrionLib:MakeWindow({
+    Name = "เมนูสคริปต์ของฉัน", 
+    HidePremium = false, 
+    SaveConfig = false
+})
+
+-- ชื่อแท็บใช้ภาษาไทยได้
+local Tab = Window:MakeTab({
+    Name = "หน้าหลัก",
+    Icon = "rbxassetid://4483345998",
+    PremiumOnly = false
+})
+
+-- ข้อความในปุ่มใช้ภาษาไทยได้
+Tab:AddButton({
+    Name = "กดเพื่อวาร์ป",
+    Callback = function()
+        print("กดปุ่มวาร์ปแล้ว!")
+    end    
+})
+
+OrionLib:Init()
